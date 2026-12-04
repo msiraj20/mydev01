@@ -30,12 +30,3 @@ resource stg 'Microsoft.Storage/storageAccounts@2023-01-01' = {
 
 output storageAccountId string = stg.id
 output storageAccountNameOut string = stg.name
-```
-
-Deploy:
-```bash
-az deployment group create \
-  --resource-group <rg-name> \
-  --template-file main.bicep \
-  --parameters storageAccountName=<globally-unique-name>
-```
