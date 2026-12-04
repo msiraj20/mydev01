@@ -1,4 +1,3 @@
-```bicep
 @description('Storage account name (3-24 chars, lowercase letters and numbers).')
 param storageAccountName string
 
